@@ -107,7 +107,7 @@ function NetworkDiagram() {
     <div className="pnv-network" id="PlantNetworkVisual">
       <div className="pnv-network-heading">
         <span className="pnv-status-dot"></span>
-        CONNECTED INDUSTRIAL ECOSYSTEM
+       hello
         <span className="pnv-network-live">MULTI-PLANT · MULTI-SITE · ONE VIEW</span>
       </div>
 
