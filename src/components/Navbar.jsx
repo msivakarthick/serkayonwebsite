@@ -109,7 +109,7 @@ function Navbar() {
                 setContactOpen(true);
               }}
             >
-              Speak to Serkayon
+              Talk to Serkayon
               <FontAwesomeIcon icon={faArrowRight} className="talk-btn" />
             </button>
           </nav>
